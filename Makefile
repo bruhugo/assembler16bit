@@ -21,5 +21,5 @@ bench-store:
 benchstat:
 	benchstat benchmarks/*
 
-run:
+compile:
 	go run . -i programs/${p} -o output -v

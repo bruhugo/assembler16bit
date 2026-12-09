@@ -74,6 +74,8 @@ Notice that some instructions that take three parameters can also take only two.
 
 ADD r0, r0, r1  is the same as  ADD r0, r1
 
+You cannot use literals for some parameters for some instructions. For example, the STR instruction only accepts literals for the fist paremeters, i.e. the address)
+
 ## How to use the assembler
 
 Download the binary located in the release page of this repository and download the one for your OS and architecture. After that, you can run the executable as following (change "assembler" for whatever name your executable has):
