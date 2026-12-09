@@ -2,6 +2,10 @@
 
 I'm building a 16-bit computer in a simulator called Logisim, and in order to write programs faster, I made an assembler written in Go that translates common assembly instructions into machine code instructions.
 
+## Documentation
+
+You can check the documentation in DOCUMENTATION.md
+
 ## Assembler structure
 
 The assembler is divided in three main parts, each performing one specific task. I'm no expert on compilers and interpreters, so it might not follow the best structure for an assembler, but I works, and that's what matters :)
