@@ -74,6 +74,14 @@ func (t *Tokenizer) NewToken() Token {
 		}
 	case isAlnum(r):
 		token = t.getWord()
+	// next line on windows
+	case r == '\r':
+		t.line++
+		t.column = 0
+		t.i += 2
+		token = &SimpleToken{
+			t: TokenTypeNewLine,
+		}
 	case r == '\n':
 		t.line++
 		t.column = 0
